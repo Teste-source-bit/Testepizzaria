@@ -1,0 +1,16 @@
+{
+  "businessName": "Pizza Paris",
+  "colors": {
+    "brand": "#8b1e26",
+    "brandContrast": "#ffffff",
+    "accent": "#d97706",
+    "surface": "#fdfbf7",
+    "ink": "#1e1815"
+  },
+  "fonts": {
+    "heading": "playfair-display",
+    "body": "plus-jakarta-sans"
+  },
+  "logo": null,
+  "icon": null
+}
